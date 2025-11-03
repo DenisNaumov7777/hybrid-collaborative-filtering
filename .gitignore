@@ -1,0 +1,18 @@
+
+---
+
+## ✅ `.gitignore`
+
+```bash
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.ipynb_checkpoints
+env/
+.venv/
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.tmp
